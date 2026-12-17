@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep dark background -->
+    <path
+        android:fillColor="#0D0E14"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Subtle rose-gold / pastel pink inner frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#55F6C8CE"
+        android:strokeWidth="1.6"
+        android:pathData="M24,14 L84,14 A10,10 0 0,1 94,24 L94,84 A10,10 0 0,1 84,94 L24,94 A10,10 0 0,1 14,84 L14,24 A10,10 0 0,1 24,14 Z" />
+
+    <!-- Mint / Green Audio Soundwave bars at top center -->
+    <path
+        android:strokeColor="#34D399"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M41,34 L41,38 M45.5,30 L45.5,42 M50,26 L50,46 M54,23 L54,49 M58,26 L58,46 M62.5,30 L62.5,42 M67,34 L67,38" />
+
+    <!-- Candlestick wicks (Pastel Pink) -->
+    <path
+        android:strokeColor="#F6C8CE"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M31,56 L31,79 M39,51 L39,74 M47,55 L47,76 M55,58 L55,75 M63,53 L63,72 M71,48 L71,67 M79,41 L79,63" />
+
+    <!-- Candlestick bodies (Pastel Pink) -->
+    <path
+        android:fillColor="#F6C8CE"
+        android:pathData="M28.8,61h4.4v12h-4.4z M36.8,56h4.4v12h-4.4z M44.8,60h4.4v10h-4.4z M52.8,62h4.4v8h-4.4z M60.8,57h4.4v10h-4.4z M68.8,52h4.4v10h-4.4z M76.8,45h4.4v12h-4.4z" />
+
+    <!-- Smooth upward trend curve (Warm Pastel Rose) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F9A8D4"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M27,76 C35,62 43,66 53,68 C63,70 71,59 79,45" />
+</vector>
